@@ -1,6 +1,6 @@
 # cliente/cliente.py --- consume la API ---
 import requests
-BASE = "http://localhost:8000"  # al desplegar, cambia por la URL publica
+BASE = "https://nube-u2-25690191-1.onrender.com"  # al desplegar, cambia por la URL publica
 
 salud = requests.get(f"{BASE}/health", timeout=10)  # 1) esta vivo?
 print("Salud:", salud.status_code, salud.json())
